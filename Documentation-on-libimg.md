@@ -1,16 +1,16 @@
 ## libimg structures
 #### Image
-* dword Checksum - ?, Width ROL 16) OR Height) XOR Data[0] ignored so far
-* dword Width - image width in pixels
-* dword Height - image height in pixels
-* dword Next - pointer to next image, may used in linked lists (?)
-* dword Previous - pointer to previous image, may used in linked lists (?)
-* dword Type - image type, one of Image.bppN
-* dword Data - image bytes
-* dword Palette - ?, used iff Type eq Image.bpp1, Image.bpp2, Image.bpp4 or Image.bpp8i
-* dword Extended - ?
-* dword Flags - ?, bitfield
-* dword Delay - ?, used iff Image.IsAnimated is set in Flags
+* dword **Checksum** - ?, Width ROL 16) OR Height) XOR Data[0] ignored so far
+* dword **Width** - image width in pixels
+* dword **Height** - image height in pixels
+* dword **Next** - pointer to next image, may used in linked lists (?)
+* dword **Previous** - pointer to previous image, may used in linked lists (?)
+* dword **Type** - image type, one of Image.bppN
+* dword **Data** - image bytes
+* dword **Palette** - ?, used iff Type eq Image.bpp1, Image.bpp2, Image.bpp4 or Image.bpp8i
+* dword **Extended** - ?
+* dword **Flags** - ?, bitfield
+* dword **Delay** - ?, used iff Image.IsAnimated is set in Flags
 
 ## libimg functions
 
