@@ -1,7 +1,7 @@
 * For kernel commits, the `Krn:` prefix is used. \
 If the changes affect one specific subsystem, then it is written after the slash, for example `Krn/boot:`
 
-* The Apps prefix is used for applications: 
+* For applications, the `Apps:` prefix is used: \
 If there is something common to all programs, for example: \
 `Apps: Add if.inc macro for HLL-style conditional operations`. \
 If there are changes in a specific program then commit name will start with `Apps/appname:`
