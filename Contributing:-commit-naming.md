@@ -12,7 +12,7 @@ In the same way:
 * `Build:` for build scripts, CI/CD stuff
 * `Docs:` for documentation
 
-Examples:
+Examples: \
 `Krn: Now only Russian and English languages ​​are supported` \
 `Drv/ar81xx: fix chip detection`
  
