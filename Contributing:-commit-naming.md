@@ -13,6 +13,6 @@ In the same way:
 * `Docs:` for documentation
 
 Examples:
-`Krn: Now only Russian and English languages ​​are supported`
+`Krn: Now only Russian and English languages ​​are supported` \
 `Drv/ar81xx: fix chip detection`
  
