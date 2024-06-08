@@ -1,11 +1,9 @@
 # General process
 To contribute to the project, all stages must be completed:
-- creating a pull request;
+- creating a pull request (PR);
 - passing CI;
-- review;
-- testing;
-- approval from 2-3 developers;
-- merged into the `main` branch.
+- review and testing;
+- approve and merged into the `main` branch.
 
 # Creating a pull request
 ## Code style:
@@ -55,4 +53,14 @@ A pull request must match one pattern:
 ```
 And solve one or more issues (if they are related).
 
+# Passing CI
+CI uses [GitHub Action](https://github.com/kolibrios-nextgen/kolibrios-nextgen/actions), so it starts automatically as soon as you create a PR.
 
+CI checks the formatting of the kernel code and launches a full build of the OS distribution.
+
+# Review and testing
+The main developers from KolibriOS-NG Team will study the changes and do some testing according to what you write in the __"Testing"__ section. 
+During the review process, either an approval will be received, or there will be a request for additional changes, in rare cases, rejection of the changes.
+
+# Merging into `main`
+Committing to the `main` branch is completely prohibited. All changes must go through the stages described above. The PR merging now occurs according to the __Rebase and merge__ principle, so a merge commit is not created and all changes from the PR go into the `master` "as is".
