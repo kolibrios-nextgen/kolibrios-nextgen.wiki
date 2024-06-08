@@ -21,7 +21,9 @@ The commit title must always start with a prefix like `Prefix:`. The prefix mean
 * `Skins` - skins;
 * `Build:` - build system;
 * `CI/CD:` - CI/CD;
-* `Docs:` - internal  documentation.
+* `Docs:` - internal  documentation;
+* `All:` - for massive changes (try to avoid);
+* `Other:` - unclassifiable changes.
 
 If changes are made to a specific OS component, then you need to write the name of the component (by directory name) separated by `/`. For example `Apps/shell:`, `Libs/libimg:`. Text after commit prefix must start with a capital letter.
 ### Signoff
