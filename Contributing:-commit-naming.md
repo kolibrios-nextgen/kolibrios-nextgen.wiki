@@ -6,6 +6,8 @@ If there is something common to all programs, for example: \
 `Apps: Add if.inc macro for HLL-style conditional operations`. \
 If there are changes in a specific program then commit name will start with `Apps/appname:`
 
+* NOTE: Text after commit prefix must start with a capital letter
+
 In the same way:
 * `Drv:` for drivers
 * `Libs:` for libraries
