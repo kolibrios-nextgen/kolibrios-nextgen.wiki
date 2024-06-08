@@ -12,6 +12,7 @@ In the same way:
 * `Skins` for skins
 * `Build:` for build scripts, CI/CD stuff
 * `Docs:` for documentation
+* `All:` for global changes in repo (e.g. .gitignore update)
 
 Examples: \
 `Krn: Now only Russian and English languages ​​are supported` \
